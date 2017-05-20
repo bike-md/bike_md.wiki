@@ -1,0 +1,1 @@
+Our code of conduct is very simple: Be nice to everyone! If someone is making you mad, walk away! Absolutely no discrimination on any kind for any reason. Keep your language clean and work together to solve problems!  
