@@ -11,5 +11,5 @@ Space after function name: `function name (arg) { ... };`
 
 Use strict comparison operators, `===` and `!==`;
 
-Four space indention 
+Four space indention(using tabs or the space bar, whatever you prefer. Please, no debates about tabs vs. spaces)
 
