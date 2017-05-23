@@ -13,3 +13,5 @@ Use strict comparison operators, `===` and `!==`;
 
 Four space indention(using tabs or the space bar, whatever you prefer. Please, no debates about tabs vs. spaces)
 
+D.R.Y. code
+
