@@ -7,7 +7,7 @@ Use semicolons to end lines;
 
 Space after keywords: `if (condition) { ... };`
 
-Space after function name: `function name (arg) { ... };`
+Space after function name/args: `function name(arg) { ... };`
 
 Use strict comparison operators, `===` and `!==`;
 
