@@ -9,5 +9,5 @@ Space after keywords: `if (condition) { ... };`
 
 Space after function name: `function name (arg) { ... };`
 
-Use strict comparison operators when comparing, `===` and `!==`;
+Use strict comparison operators, `===` and `!==`;
 
