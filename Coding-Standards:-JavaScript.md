@@ -2,6 +2,9 @@ These are the basic guidelines for our JS code. If something is not covered here
 
 
 Variable and Function names: camelCase;
+
 Use semicolons to end lines;  
+
 Space after keywords: `if (condition) { ... };`
+
 Space after function name: `function name (arg) { ... };`
